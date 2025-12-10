@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3a60fb5596ab504429f40120bd026aaf
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - gameData: {fileID: 11400000, guid: 3dd48a0962eacd54b89286d2d64bbfe0, type: 2}
+  - levelLoader: {instanceID: 0}
+  - moveText: {instanceID: 0}
+  - goalsText: {instanceID: 0}
+  - grid: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
